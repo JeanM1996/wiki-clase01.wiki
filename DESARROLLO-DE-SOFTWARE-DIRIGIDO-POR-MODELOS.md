@@ -4,7 +4,7 @@ Es un nuevo paradigma de desarrollo de software que promete mejorar basandose en
 ## **Ciclo de vida dirigido por modelos**
 En el ciclo de vida de MDD siempre cada transformación es realizada mediante el uso de herramientas, este ciclo nace de un problema real del cual se realiza el modelado, difiere del proceso tradicional debido a que en este paradigma la programación es realizada por herramientas automaticas
 ### 
-![](https://ibb.co/RNRbdKS)
+[Ciclo vida](![](https://ibb.co/RNRbdKS))
 En la imagen se puede ver Arquitectura de Metamodelado de 4 capas en MDA MDA plantea una metodología basada en la generación de modelos (PIM y PSM), los cuales pueden transformarse en otros modelos sucesivamente hasta obtener una representación final.
 
 ## **Orígenes de MDD**
