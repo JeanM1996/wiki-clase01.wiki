@@ -8,5 +8,15 @@ En el ciclo de vida de MDD siempre cada transformación es realizada mediante el
 En la imagen se puede ver Arquitectura de Metamodelado de 4 capas en MDA MDA plantea una metodología basada en la generación de modelos (PIM y PSM), los cuales pueden transformarse en otros modelos sucesivamente hasta obtener una representación final.
 
 ## **Orígenes de MDD**
-
+Se puede concebir los origenes de MDD como la evolución natural de la infgenieria de software basada en modelos y que ha sido enriquericida con la adición de transformación automatica entre los diversos modelos que se tienen presentes. Es decir se mantienen presentes las ideas y conceptos central.
 ## **Beneficios de MDD**
+Entre varios beneficios de MDD tenemos 
+* Incremento de la productividad
+* Adaptación a los cambios tecnologicos
+* Adaptación a los cambios en los requisitos
+* Consistencia
+* Re-uso
+* Mejora de la comunicación con usuarios
+* Mejora de la comunicación con el equipo
+* Captura la experiencia
+* Posibilita demorar definir tecnologias al focalizar el modelado inicial
